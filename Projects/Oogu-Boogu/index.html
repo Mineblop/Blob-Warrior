@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oogu Boogu Platformer</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #1a1a2e;
+            font-family: Arial, sans-serif;
+        }
+        #gameContainer {
+            text-align: center;
+        }
+        canvas {
+            border: 3px solid #16213e;
+            background: #0f3460;
+            display: block;
+            margin: 0 auto;
+        }
+        #ui {
+            color: #eee;
+            margin-top: 10px;
+            font-size: 18px;
+        }
+        #controls {
+            color: #aaa;
+            margin-top: 15px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui">
+            <span id="health">Health: 100</span> |
+            <span id="score">Score: 0</span> |
+            <span id="level">Level: 1</span> |
+            <span id="coins">💰 Coins: 0</span>
+        </div>
+        <div id="controls">
+            <strong>Controls:</strong> WASD/Arrow Keys to move & jump | SPACE to attack | C to dash
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
